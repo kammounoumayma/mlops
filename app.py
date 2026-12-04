@@ -54,8 +54,7 @@ class Client(BaseModel):
 # =====================================
 @app.get("/health")
 def health():
-    return {"status": "ok"}
-
+    return {"status": "ko"}
 
 # =====================================
 # 6. Endpoint POST /predict
